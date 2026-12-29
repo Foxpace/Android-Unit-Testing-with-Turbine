@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Testing StateFlow with Turbine</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#6531A0"/>
+      <stop offset="1" stop-color="#27204D"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 66h88" opacity=".45"/>
+    <circle cx="27" cy="66" r="7" fill="#fff"/>
+    <circle cx="64" cy="66" r="18" fill="#6136A9" stroke="#87F0D8"/>
+    <path d="m55 66 6 6 12-13" stroke="#87F0D8"/>
+    <circle cx="101" cy="66" r="7" fill="#fff"/>
+  </g>
+</svg>
